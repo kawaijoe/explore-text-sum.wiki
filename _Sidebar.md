@@ -2,7 +2,7 @@
   * [Environment](https://github.com/kawaijoe/explore-text-sum/wiki/Environment)
     * [Hardware](https://github.com/kawaijoe/explore-text-sum/wiki/Environment#hardware)
     * [Software](https://github.com/kawaijoe/explore-text-sum/wiki/Environment#software)
-  * [NLP Basics](https://github.com/kawaijoe/explore-text-sum/wiki/Natural Language Processing(NLP) Basics)
+  * [NLP Basics](https://github.com/kawaijoe/explore-text-sum/wiki/Natural-Language-Processing-(NLP)-Basics)
 * [Dataset]()
   * [DeepMind Q&A Dataset (CNN & DailyMail)]()
   * [Australian Legal Case Reports]()

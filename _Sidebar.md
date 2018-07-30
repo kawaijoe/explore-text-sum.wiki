@@ -1,4 +1,4 @@
-* Getting Started
+* [Getting Started](https://github.com/kawaijoe/explore-text-sum/wiki/Getting-Started)
   * Environment
     * Hardware
     * Software

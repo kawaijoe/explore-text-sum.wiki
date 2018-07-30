@@ -1,4 +1,4 @@
-## Seq2Seq
+## Sequence-to-Sequence (Seq2seq)
 
 
 ## Pointer-Generator

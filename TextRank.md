@@ -1,8 +1,14 @@
 ![TextRank](https://github.com/kawaijoe/explore-text-sum/blob/master/images/extractive/TextRank.PNG)
-
+* Based on [Google's PageRank](http://ilpubs.stanford.edu:8090/422/1/1999-66.pdf) Algorithm
+* Graph-based Ranking Statistical Model
+* Each Node is a Sentence
+* Ranking Sentences with Underlying Assumption that Summary Sentences are Similar to most other Sentences
 
 # pyTextRank
-
+* Python Implementation of TextRank
+* Slight Improvements to TextRank
+  * Lemmatization instead of Stemming
+* [Link](https://github.com/ceteri/pytextrank) to pyTextRank's GitHub
 
 ## Running the Model
 

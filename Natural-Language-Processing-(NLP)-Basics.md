@@ -5,4 +5,4 @@ Natural language processing (NLP) is a branch of artificial intelligence that he
 |Technique|Example|Output|
 |:--------|:------|:-----|
 |Sentence Segmentation|Melvin is an intern at CSIT. He is under the Software Engineering and Analytics department.|Sentence 1 - Melvin is an intern at CSIT. Sentence 2 - He is under the Software Engineering and Analytics department.|
-|
+|Tokenization|Apple is looking at buying U.K. startup for $1 billion.|{Apple, is, looking, at, buying, U.K., startup, for, $, 1, billion, .}|

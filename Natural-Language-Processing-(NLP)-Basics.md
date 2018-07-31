@@ -24,6 +24,7 @@ For grammatical reasons, documents are going to use different forms of a word, s
 The goal of both stemming and lemmatization is to reduce inflectional forms and sometimes derivationally related forms of a word to a common base form. For instance:
 
 **Stemming**
+
 |Input|Output|
 |:----|:-----|
 |Is|Is|
@@ -34,6 +35,7 @@ The goal of both stemming and lemmatization is to reduce inflectional forms and 
 A fast and simple way (‘brute force’ method) compared to lemmatization. (Pattern-based/ Rule-based, e.g. removing back of a word that ends with ‘es’, ‘s’, ‘ss’, ‘ing’)
 
 **Lemmatization**
+
 |Input|Output|
 |:----|:-----|
 |Is|Be|

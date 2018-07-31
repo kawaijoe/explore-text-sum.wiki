@@ -16,7 +16,7 @@ The part of speech explains how a word is used in a sentence. There are eight ma
 
 ![Image](https://github.com/kawaijoe/explore-text-sum/blob/master/images/pos-tagging.PNG)
 
-This is done to accomplish other NLP techniques and to also give meaning of the word and the syntactic role of a word by assigning linguistic information to the words. In this project PoS tagging is achieved using the [Spacy](https://spacy.io/usage/linguistic-features) library.
+This is done to accomplish other NLP techniques and to also give meaning of the word and the syntactic role of a word by assigning linguistic information to the words. In this project PoS tagging is achieved using the [Spacy library](https://spacy.io/usage/linguistic-features).
 
 ### Stemming
 

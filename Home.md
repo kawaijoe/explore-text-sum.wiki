@@ -1,4 +1,4 @@
-### Project Title
+## Project Title
 Exploration of Automatic Text Summarization Algorithms
 
 ### Project Overview/Background

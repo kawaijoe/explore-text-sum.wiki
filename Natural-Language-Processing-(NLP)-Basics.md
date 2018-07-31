@@ -46,7 +46,20 @@ A fast and simple way (‘brute force’ method) compared to lemmatization. (Pat
 Done in a _proper_ manner and requires additional steps. Requires PoS tagging and a vocabulary dictionary, aims to remove only the inflectional endings and to return the base word.
 
 ### Stop words Removal
+Removing stop words which are common words of a particular language, which are negligible to the meaning of the document. 
 
+Examples of English stop words
+⋅⋅* a
+⋅⋅* i
+⋅⋅* the
+⋅⋅* this
+⋅⋅* there
+
+Examples of Chinese stop words
+⋅⋅* 的
+⋅⋅* 不
+⋅⋅* 在
+⋅⋅* 有
+⋅⋅* 是
 
 These NLP Techniques were achieved by using the [Spacy library](https://spacy.io/).
-

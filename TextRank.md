@@ -13,7 +13,7 @@
   * Stop words Removal Only
   * Lemmatization Only
   * No NLP
-* [Link](https://github.com/ceteri/pytextrank) to pyTextRank's GitHub
+* [Link to pyTextRank's GitHub](https://github.com/ceteri/pytextrank)
 
 ### Running the Model
 
@@ -24,7 +24,7 @@
 * NLP Combinations
   * No NLP
   * Stop words Removal Only
-* [Link](https://github.com/letiantian/TextRank4ZH) to TextRank4ZH's GitHub
+* [Link to TextRank4ZH's GitHub](https://github.com/letiantian/TextRank4ZH) 
 
 ### Running the Model
 

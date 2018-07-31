@@ -19,6 +19,10 @@ The part of speech explains how a word is used in a sentence. There are eight ma
 This is done to accomplish other NLP techniques and to also give meaning of the word and the syntactic role of a word by assigning linguistic information to the words.
 
 ### Stemming and Lemmatization
+For grammatical reasons, documents are going to use different forms of a word, such as organize, organizes, and organizing. Additionally, there are families of derivationally related words with similar meanings, such as democracy, democratic, and democratization. In many situations, it seems as if it would be useful for a search for one of these words to return documents that contain another word in the set.
+
+The goal of both stemming and lemmatization is to reduce inflectional forms and sometimes derivationally related forms of a word to a common base form. For instance:
+
 #### Stemming
 |Input|Output|
 |:----|:-----|
@@ -27,6 +31,8 @@ This is done to accomplish other NLP techniques and to also give meaning of the 
 |Having|Hav|
 |Cats|Cat|
 
+A fast and simple way (‘brute force’ method) compared to lemmatization. (Pattern-based/ Rule-based, e.g. removing back of a word that ends with ‘es’, ‘s’, ‘ss’, ‘ing’)
+
 #### Lemmatization
 |Input|Output|
 |:----|:-----|
@@ -34,6 +40,8 @@ This is done to accomplish other NLP techniques and to also give meaning of the 
 |Ponies|Pony|
 |Having|Have|
 |Cats|Cat|
+
+Done in a _proper_ manner and requires additional steps. Requires PoS tagging and a vocabulary dictionary, aims to remove only the inflectional endings and to return the base word.
 
 ### Stop words Removal
 

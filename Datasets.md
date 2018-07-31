@@ -17,4 +17,8 @@
 * [Link to download](http://icrc.hitsz.edu.cn/Article/show/139.html) _Requires application to obtain corpus_
 
 ## Pre-processing of Datasets
-* 
+* Done via Python
+* Cleaning
+  * CNN & DailyMail
+  * Australian Legal Case Reports
+  * LCSTS

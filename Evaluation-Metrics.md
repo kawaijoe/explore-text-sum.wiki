@@ -1,4 +1,4 @@
-## What is Evaluation Metrics
+## What is Evaluation Metrics?
 After implementing a model and getting some output, summaries in this case, the next step is to find out how effective is the model based on some metric. Evaluation of a summary is a difficult task because there is no ideal summary for a document or a collection of documents and the definition of a good summary is an open question to a large extent. Additionally, human evaluation can be bias and costly. However, there is still a need for a standard evaluation metric to score and compare the models, the one commonly used for text summarization is the ROUGE metric.
 
 ## ROUGE Score

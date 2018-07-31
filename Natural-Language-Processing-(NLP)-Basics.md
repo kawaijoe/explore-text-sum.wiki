@@ -6,6 +6,8 @@ Natural language processing (NLP) is a branch of artificial intelligence that he
 ### Tokenization
 |Example|Result|
 |------:|-----:|
+|Melvin and Joe enjoyed working together the past 6 months.|{Melvin, and, Joe, enjoyed, working, together, the, past, 6, months, .}|
+|我爱我的电脑|{我, 爱, 我的, 电脑}|
 
 ### Part-of-Speech (PoS) Tagging
 ![Image](https://github.com/kawaijoe/explore-text-sum/blob/master/images/pos-tagging.PNG)

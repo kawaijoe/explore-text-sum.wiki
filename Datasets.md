@@ -18,8 +18,11 @@
 
 ## Pre-processing of Datasets
 * Done via Python
-* Cleaning
+* Pre-processing contains:
+  * Cleaning
+  * Re-formatting
+  * Splitting
+* Pre-processing files
   * [CNN & DailyMail](https://github.com/kawaijoe/explore-text-sum/tree/master/datasets/cnn%26dm)
   * [Australian Legal Case Reports]()
   * [LCSTS](https://github.com/kawaijoe/explore-text-sum/tree/master/datasets/lcsts)
-* Splitting

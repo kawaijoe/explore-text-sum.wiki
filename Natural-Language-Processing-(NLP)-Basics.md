@@ -6,6 +6,7 @@ Natural language processing (NLP) is a branch of artificial intelligence that he
 ### Tokenization
 
 ### Part-of-Speech (PoS) Tagging
+![Image](https://github.com/kawaijoe/explore-text-sum/blob/master/images/pos-tagging.PNG)
 
 ### Stemming
 

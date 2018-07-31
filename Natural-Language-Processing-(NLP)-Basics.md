@@ -12,7 +12,8 @@ Natural language processing (NLP) is a branch of artificial intelligence that he
 Given a character sequence and a defined document unit, tokenization is the task of chopping it up into pieces, called tokens , perhaps at the same time throwing away certain characters, such as punctuation.
 
 ### Part-of-Speech (PoS) Tagging
-The part of speech explains how a word is used in a sentence. There are eight main parts of speech - nouns, pronouns, adjectives, verbs, adverbs, prepositions, conjunctions and interjections.
+The part of speech explains how a word is used in a sentence. There are eight main parts of speech - nouns, pronouns, adjectives, verbs, adverbs, prepositions, conjunctions and interjections. Part-Of-Speech (PoS) Tagging simply means labeling words with their appropriate PoS.
+
 ![Image](https://github.com/kawaijoe/explore-text-sum/blob/master/images/pos-tagging.PNG)
 
 ### Stemming

@@ -19,7 +19,7 @@ Only the first 2 methods are of particular interest in this project, as they are
 The aim of this project is to explore the viability of computer-automated text summarization techniques through automated standardized testing.
 
 ### Project Timeline
-![Image](/timeline.PNG)
+![Image](https://github.com/kawaijoe/explore-text-sum/blob/master/timeline.PNG)
 
 ### Internship Project
 This project was done during Melvin and Joe's 6 months internship for Ngee Ann Polytechnic semester 3.1.

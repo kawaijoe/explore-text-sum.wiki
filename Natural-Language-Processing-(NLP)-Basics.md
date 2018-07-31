@@ -19,8 +19,20 @@ The part of speech explains how a word is used in a sentence. There are eight ma
 This is done to accomplish other NLP techniques and to also give meaning of the word and the syntactic role of a word by assigning linguistic information to the words. In this project PoS tagging is achieved using the [Spacy library](https://spacy.io/usage/linguistic-features).
 
 ### Stemming
+|Input|Output|
+|:----|:-----|
+|Is|Is|
+|Ponies|Pony|
+|Having|Hav|
+|Cats|Cat|
 
 ### Lemmatization
+|Input|Output|
+|:----|:-----|
+|Is|Be|
+|Ponies|Pony|
+|Having|Have|
+|Cats|Cat|
 
 ### Stop words Removal
 

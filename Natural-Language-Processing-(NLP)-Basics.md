@@ -18,7 +18,8 @@ The part of speech explains how a word is used in a sentence. There are eight ma
 
 This is done to accomplish other NLP techniques and to also give meaning of the word and the syntactic role of a word by assigning linguistic information to the words.
 
-### Stemming
+### Stemming and Lemmatization
+#### Stemming
 |Input|Output|
 |:----|:-----|
 |Is|Is|
@@ -26,7 +27,7 @@ This is done to accomplish other NLP techniques and to also give meaning of the 
 |Having|Hav|
 |Cats|Cat|
 
-### Lemmatization
+#### Lemmatization
 |Input|Output|
 |:----|:-----|
 |Is|Be|

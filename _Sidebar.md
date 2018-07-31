@@ -4,7 +4,7 @@
     * [Hardware](https://github.com/kawaijoe/explore-text-sum/wiki/Environment#hardware)
     * [Software](https://github.com/kawaijoe/explore-text-sum/wiki/Environment#software)
   * [NLP Basics](https://github.com/kawaijoe/explore-text-sum/wiki/Natural-Language-Processing-(NLP)-Basics)
-* [Dataset](https://github.com/kawaijoe/explore-text-sum/wiki/Datasets)
+* [Datasets](https://github.com/kawaijoe/explore-text-sum/wiki/Datasets)
   * [DeepMind Q&A Dataset (CNN & DailyMail)](https://github.com/kawaijoe/explore-text-sum/wiki/Datasets#deepmind-qa-dataset-cnn--dailymail)
   * [Australian Legal Case Reports](https://github.com/kawaijoe/explore-text-sum/wiki/Datasets#australian-legal-case-reports)
   * [Large Scale Chinese Short Text Summarization Dataset (LCSTS)](https://github.com/kawaijoe/explore-text-sum/wiki/Datasets#large-scale-chinese-short-text-summarization-dataset-lcsts)

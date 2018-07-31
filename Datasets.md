@@ -19,7 +19,7 @@
 ## Pre-processing of Datasets
 * Done via Python
 * Cleaning
-  * [CNN & DailyMail]()
+  * [CNN & DailyMail](https://github.com/kawaijoe/explore-text-sum/tree/master/datasets/cnn%26dm)
   * [Australian Legal Case Reports]()
-  * [LCSTS]()
+  * [LCSTS](https://github.com/kawaijoe/explore-text-sum/tree/master/datasets/lcsts)
 * Splitting

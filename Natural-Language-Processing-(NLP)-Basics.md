@@ -49,17 +49,17 @@ Done in a _proper_ manner and requires additional steps. Requires PoS tagging an
 Removing stop words which are common words of a particular language, which are negligible to the meaning of the document. 
 
 Examples of English stop words
-⋅⋅* a
-⋅⋅* i
-⋅⋅* the
-⋅⋅* this
-⋅⋅* there
+* a
+* i
+* the
+* this
+* there
 
 Examples of Chinese stop words
-⋅⋅* 的
-⋅⋅* 不
-⋅⋅* 在
-⋅⋅* 有
-⋅⋅* 是
+* 的
+* 不
+* 在
+* 有
+* 是
 
 These NLP Techniques were achieved by using the [Spacy library](https://spacy.io/).

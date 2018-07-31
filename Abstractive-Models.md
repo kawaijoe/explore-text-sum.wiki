@@ -1,1 +1,3 @@
-wf
+Abstractive Text Summarization refers to generating summaries from scratch. This is usually more complex compared to Extractive Text Summarization techniques and usually uses a neural network.
+
+This chapter will detail the two different nerual network used; [Seq2Seq](https://github.com/kawaijoe/explore-text-sum/wiki/Sequence-to-sequence-(Seq2seq)) and [Pointer-Generator](https://github.com/kawaijoe/explore-text-sum/wiki/Pointer-Generator) Networks. Apart from the networks, the different [tools](https://github.com/kawaijoe/explore-text-sum/wiki/Other-Tools) used in analysis and training are covered.

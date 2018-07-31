@@ -19,6 +19,7 @@
 ## Pre-processing of Datasets
 * Done via Python
 * Cleaning
-  * CNN & DailyMail
-  * Australian Legal Case Reports
-  * LCSTS
+  * [CNN & DailyMail]()
+  * [Australian Legal Case Reports]()
+  * [LCSTS]()
+* Splitting

@@ -1,4 +1,4 @@
-* [Introduction](https://github.com/kawaijoe/explore-text-sum/wiki/Introduction)
+* [Introduction](https://github.com/kawaijoe/explore-text-sum/wiki/Home)
 * [Getting Started](https://github.com/kawaijoe/explore-text-sum/wiki/Getting-Started)
   * [Environment](https://github.com/kawaijoe/explore-text-sum/wiki/Environment)
     * [Hardware](https://github.com/kawaijoe/explore-text-sum/wiki/Environment#hardware)

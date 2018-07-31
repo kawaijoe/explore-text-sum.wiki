@@ -13,19 +13,17 @@
   * Stop words Removal Only
   * Lemmatization Only
   * No NLP
-* [Link to pyTextRank's GitHub](https://github.com/ceteri/pytextrank)
 
 ### Running the Model
-
-### Other Resources & Dependencies
 
 ## TextRank4ZH
 * Chinese Python Implementation of TextRank
 * NLP Combinations
   * No NLP
   * Stop words Removal Only
-* [Link to TextRank4ZH's GitHub](https://github.com/letiantian/TextRank4ZH) 
 
 ### Running the Model
 
-### Other Resources & Dependencies
+## Other Resources & Dependencies
+* [Link to pyTextRank's GitHub](https://github.com/ceteri/pytextrank)
+* [Link to TextRank4ZH's GitHub](https://github.com/letiantian/TextRank4ZH) 

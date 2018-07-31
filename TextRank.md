@@ -4,19 +4,28 @@
 * Each Node is a Sentence
 * Ranking Sentences with Underlying Assumption that Summary Sentences are Similar to most other Sentences
 
-# pyTextRank
+## pyTextRank
 * Python Implementation of TextRank
 * Slight Improvements to TextRank
   * Lemmatization instead of Stemming
+* NLP Combinations
+  * All NLP
+  * Stop words Removal Only
+  * Lemmatization Only
+  * No NLP
 * [Link](https://github.com/ceteri/pytextrank) to pyTextRank's GitHub
 
-## Running the Model
+### Running the Model
 
-## Other Resources & Dependencies
+### Other Resources & Dependencies
 
-# TextRank4ZH
+## TextRank4ZH
+* Chinese Python Implementation of TextRank
+* NLP Combinations
+  * No NLP
+  * Stop words Removal Only
+* [Link](https://github.com/letiantian/TextRank4ZH) to TextRank4ZH's GitHub
 
+### Running the Model
 
-## Running the Model
-
-## Other Resources & Dependencies
+### Other Resources & Dependencies

@@ -6,4 +6,4 @@ Natural language processing (NLP) is a branch of artificial intelligence that he
 |:--------|:------|:-----|
 |Sentence Segmentation|Melvin is an intern at CSIT. He is under the Software Engineering and Analytics department.|Sentence 1 - Melvin is an intern at CSIT. Sentence 2 - He is under the Software Engineering and Analytics department.|
 |Tokenization|Apple is looking at buying U.K. startup for $1 billion.|{Apple, is, looking, at, buying, U.K., startup, for, $, 1, billion, .}|
-|Part-of-Speech (PoS) Tagging|Melvin and Joe enjoyed working together the past 6 months.|Text|tag|
+|Part-of-Speech (PoS) Tagging|Melvin and Joe enjoyed working together the past 6 months.|{Melvin-Noun, and-Conjunction, Joe-Noun, enjoyed-Verb, working-Verb, together-Adverb, the-Article, past-Adjective, 6-Adjective, months-Noun}

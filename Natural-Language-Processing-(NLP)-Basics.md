@@ -4,10 +4,12 @@ Natural language processing (NLP) is a branch of artificial intelligence that he
 ## NLP Techniques
 
 ### Tokenization
-|Example|Result|
-|:------|:-----|
+|Input|Output|
+|:----|:-----|
 |Melvin and Joe enjoyed working together the past 6 months.|{Melvin, and, Joe, enjoyed, working, together, the, past, 6, months, .}|
 |我爱我的电脑|{我, 爱, 我的, 电脑}|
+
+Given a character sequence and a defined document unit, tokenization is the task of chopping it up into pieces, called tokens , perhaps at the same time throwing away certain characters, such as punctuation.
 
 ### Part-of-Speech (PoS) Tagging
 ![Image](https://github.com/kawaijoe/explore-text-sum/blob/master/images/pos-tagging.PNG)

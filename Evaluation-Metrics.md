@@ -1,5 +1,7 @@
-What is Evaluaion Metrics
+What is Evaluation Metrics
+
 Different types of evaluation metrics
+
 Benefits of automated testing + ROUGE score
 
 ## ROUGE Score

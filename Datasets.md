@@ -14,7 +14,7 @@
 ## Large Scale Chinese Short Text Summarization (LCSTS) Dataset
 * Contains Short Texts and it's Respective Gold-standard
 * Total of 2,400,591 Short Texts
-* [Link to download](http://icrc.hitsz.edu.cn/Article/show/139.html) _Requires application to obtain corpus_
+* [Link to download](http://icrc.hitsz.edu.cn/Article/show/139.html) - _Requires application to obtain corpus_
 
 ## Pre-processing of Datasets
 * Done via Python

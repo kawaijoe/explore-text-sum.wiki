@@ -4,6 +4,7 @@ Natural language processing (NLP) is a branch of artificial intelligence that he
 ## NLP Techniques
 
 ### Tokenization
+![Image](https://github.com/kawaijoe/explore-text-sum/blob/master/images/tokenization.PNG)
 
 ### Part-of-Speech (PoS) Tagging
 ![Image](https://github.com/kawaijoe/explore-text-sum/blob/master/images/pos-tagging.PNG)

@@ -14,7 +14,7 @@ Given a character sequence and a defined document unit, tokenization is the task
 ### Part-of-Speech (PoS) Tagging
 The part of speech explains how a word is used in a sentence. There are eight main parts of speech - nouns, pronouns, adjectives, verbs, adverbs, prepositions, conjunctions and interjections. Part-Of-Speech (PoS) Tagging simply means labeling words with their appropriate PoS. Below is an example:
 
-![Image](https://github.com/kawaijoe/explore-text-sum/blob/master/images/pos-tagging.PNG)
+![Image](https://github.com/kawaijoe/explore-text-sum/blob/master/images/NLP/pos-tagging.PNG)
 
 This is done to accomplish other NLP techniques and to also give meaning of the word and the syntactic role of a word by assigning linguistic information to the words.
 

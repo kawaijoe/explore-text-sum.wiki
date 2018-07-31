@@ -16,6 +16,8 @@
 
 ### Running the Model
 
+**Links to Jupyter Notebooks:**
+
 ## TextRank4ZH
 * Chinese Python Implementation of TextRank
 * NLP Combinations

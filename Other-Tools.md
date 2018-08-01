@@ -15,8 +15,8 @@
 ![attention visualizer](https://github.com/kawaijoe/explore-text-sum/blob/master/images/abstractive/attn-vis.PNG)
 
 - Displays the source text and generated summary.
-- Shows the heatmap of attention for each generated word.
-- Shows the Pgen values for Pointer-Generator models
+- Shows the heatmap of attention for each generated word. (Yellow words in the source text)
+- Shows the Pgen values for Pointer-Generator models. (Green words in the generated summary)
 
 ### Running the Program
 1. Download the code from the [Attention Visualizer Github](https://github.com/abisee/attn_vis)

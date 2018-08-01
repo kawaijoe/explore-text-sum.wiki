@@ -16,7 +16,7 @@
 * Total of 2,400,591 Short Texts
 * [Link to download](http://icrc.hitsz.edu.cn/Article/show/139.html) - _Requires application to obtain corpus_
 
-## Pre-processing of Datasets
+## Datasets Pre-processing
 * Done via Python
 * Pre-processing contains:
   * Cleaning

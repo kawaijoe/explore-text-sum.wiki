@@ -24,12 +24,12 @@ The original [Github](https://github.com/abisee/pointer-generator) code for the 
 |data_path|Path to .bin files.|N.A.|
 |vocab_path|Path to vocab file.|N.A.|
 |mode|Alternate between train/eval/test modes.|N.A.|
-|single_pass|Only works in test mode. Allows the model to generate an attention visulizer. |N.A.|
-|log_root|||
-|exp_name|||
+|single_pass|Only works in test mode. Allows the model to generate an attention visualizer. |N.A.|
+|log_root|Path to log file.|N.A.|
+|exp_name|Experiment Name.|N.A.|
 |max_enc_steps|Number of words the encoder will read.|Refer to the [Training Notebook](ss) for training. 120 steps for test and eval.|
 |max_dec_steps|Number of words the decoder will read.|Refer to the [Training Notebook](ss) for training. 400 steps for test and eval.|
-|vocab_size|Vocabulary size of model.|50K for English. 150K for Chinese.|
+|vocab_size|Vocabulary size of the model.|50K for English. 150K for Chinese.|
 |pointer-gen|Enables the Pointer-Generator Model.|N.A.|
 |coverage|Enables Coverage with the Pointer-Generator Model.|N.A.|
 |convert_to_coverage_model|Adds Coverage to a Pointer-Generator Model.|N.A.|

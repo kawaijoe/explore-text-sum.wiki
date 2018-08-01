@@ -21,7 +21,7 @@ Click [here](https://web.eecs.umich.edu/~mihalcea/papers/mihalcea.emnlp04.pdf) f
 There are two different pyTextRank Notebooks, the [first notebook](https://github.com/kawaijoe/explore-text-sum/blob/master/extractive%20models/pyTextRank/run_pyTextRank_perArticle_Example.ipynb) shows how a single article will be processed along with it's output, while the [second notebook](https://github.com/kawaijoe/explore-text-sum/blob/master/extractive%20models/pyTextRank/run_pyTextRank_multiple_files.ipynb) processes multiple data and then stores the generated summaries into a separate folder.
 
 **Additional Steps to Run Different NLP Combinations**
-
+***
 The original [Github](https://github.com/ceteri/pytextrank/blob/master/pytextrank/pytextrank.py) code for the pyTextRank model have been modified by the authors of this repository to run different NLP combinations. Below is a list of detailed steps to run the different NLP combinations.
 
 **1. All NLP**
@@ -62,10 +62,17 @@ line 229     word = word._replace(root=tok_lemma)
 
 ### Running the Model
 
+Step 1 - Run [run_TextRank4ZH](https://github.com/kawaijoe/explore-text-sum/blob/master/extractive%20models/TextRank4ZH/run_TextRank4ZH.ipynb)
+
+Step 2 [_Optional_] - Run [split_results](https://github.com/kawaijoe/explore-text-sum/blob/master/extractive%20models/TextRank4ZH/split_results.ipynb). This is done to split the generated summaries into 2 parts, as it will be too big for the ROUGE 2.0 package to display results onto excel.
+
+Step 3 - Run [segment_text](https://github.com/kawaijoe/explore-text-sum/blob/master/extractive%20models/TextRank4ZH/segment_text.ipynb). This is done to segment Chinese text with a library before scoring it via ROUGE 2.0 package.
+
 ## Other Resources & Dependencies
 * [pyTextRank's GitHub](https://github.com/ceteri/pytextrank)
-* [TextRank4ZH's GitHub](https://github.com/letiantian/TextRank4ZH)
 * [Spacy](https://spacy.io/usage/)
 * [NetworkX](https://networkx.github.io/documentation/stable/index.html)
 * [datasketch](https://github.com/ekzhu/datasketch)
 * [graphviz](https://pypi.org/project/graphviz/)
+* [TextRank4ZH's GitHub](https://github.com/letiantian/TextRank4ZH)
+* [Jieba's GitHub](https://github.com/fxsjy/jieba)

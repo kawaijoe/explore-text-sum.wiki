@@ -64,7 +64,7 @@ line 229     word = word._replace(root=tok_lemma)
 
 Step 1 - Run [run_TextRank4ZH](https://github.com/kawaijoe/explore-text-sum/blob/master/extractive%20models/TextRank4ZH/run_TextRank4ZH.ipynb)
 
-Step 2 [_Optional_] - Run [split_results](https://github.com/kawaijoe/explore-text-sum/blob/master/extractive%20models/TextRank4ZH/split_results.ipynb). This is done to split the generated summaries into 2 parts, as it will be too big for the ROUGE 2.0 package to display results onto excel.
+Step 2 - Run [split_results](https://github.com/kawaijoe/explore-text-sum/blob/master/extractive%20models/TextRank4ZH/split_results.ipynb). This is done to split the generated summaries into 2 parts, as it will be too big for the ROUGE 2.0 package to display results onto excel. _Take note that this step is optional, depending on the size of the dataset_.
 
 Step 3 - Run [segment_text](https://github.com/kawaijoe/explore-text-sum/blob/master/extractive%20models/TextRank4ZH/segment_text.ipynb). This is done to segment Chinese text with a library before scoring it via ROUGE 2.0 package.
 

@@ -22,7 +22,7 @@ The aim of this project is to explore the viability of computer-automated text s
 ![Image](https://github.com/kawaijoe/explore-text-sum/blob/master/images/Introduction/timeline.PNG)
 
 ## Internship Project
-This project was done during Melvin and Joe's 6 months internship for Ngee Ann Polytechnic semester 3.1.
+This project was done during Melvin and Joe's 6 months internship (semester 3.1) for Ngee Ann Polytechnic.
 
 ## Other Resources
 [Presentation Slides](https://docs.google.com/presentation/d/1YOLdGpdVXScFEUSpS68CpD7hYfAb-IoB0Q3nL1Jed70/edit?usp=sharing)

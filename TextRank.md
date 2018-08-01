@@ -24,11 +24,11 @@ There are two different pyTextRank Notebooks, the [first notebook](https://githu
 ***
 The original [Github](https://github.com/ceteri/pytextrank/blob/master/pytextrank/pytextrank.py) code for the pyTextRank model have been modified by the authors of this repository to run different NLP combinations. Below is a list of detailed steps to run the different NLP combinations.
 
-**1. All NLP**
+**1. All NLP Combination**
 
 No additional steps required, base model contains all NLP techniques (Stop words Removal + Lemmatization).
 
-**2. Stop words Removal Only**
+**2. Stop words Removal Only Combination**
 
 Comment out this chunk of code from [pyTextRank.py](https://github.com/kawaijoe/explore-text-sum/blob/master/extractive%20models/pyTextRank/code/pytextrank/pytextrank.py)
 
@@ -38,11 +38,11 @@ line 227  if pos_family in POS_LEMMA:
 line 229     word = word._replace(root=tok_lemma)
 ```
 
-**3. Lemmatization Only**
+**3. Lemmatization Only Combination**
 
 Remove all words from [stop word list](https://github.com/kawaijoe/explore-text-sum/blob/master/extractive%20models/pyTextRank/code/pytextrank/stop.txt)
 
-**4. No NLP**
+**4. No NLP Combination**
 
 Step 1 - Remove all words from [stop word list](https://github.com/kawaijoe/explore-text-sum/blob/master/extractive%20models/pyTextRank/code/pytextrank/stop.txt)
 

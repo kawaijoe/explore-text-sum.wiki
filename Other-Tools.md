@@ -1,4 +1,4 @@
-## Tensorboard
+## TensorBoard
 ![tensorboard example](https://github.com/kawaijoe/explore-text-sum/blob/master/images/abstractive/tensorboard.PNG)
 
 - Web-based software used for visualizing the training of the model.
@@ -20,7 +20,7 @@
 
 ### Running the Program
 1. Download the code from the [Attention Visualizer Github](https://github.com/abisee/attn_vis)
-2. Place the 
+2. Place the `external folder` and `index.html` into the decode directory
 3. Open the terminal, cd into the decode directory, and enter the following command.
 
    `python -m SimpleHTTPServer`
@@ -28,3 +28,7 @@
 4. Navigate to the browser on
 
    `http://<ip-address>:8000/`
+
+## Other Resources & Dependencies
+* [TensorFlow TensorBoard Documentation](https://www.tensorflow.org/guide/summaries_and_tensorboard)
+* [Attention Visualizer Github](https://github.com/abisee/attn_vis)

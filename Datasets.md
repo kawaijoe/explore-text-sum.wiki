@@ -1,12 +1,14 @@
+Below are the datasets used in this project
+
 ## DeepMind Q&A Dataset (CNN & DailyMail)
 * _Main_ Dataset
 * English News Articles
 * Each File Contains an Article and it's Respective Gold-standard
-* Total of 312085 Files
+* Total of 312,085 Files
 * [Link to download](https://cs.nyu.edu/~kcho/DMQA/)
 
 ## Australian Legal Case Reports Dataset
-* Different Domain of Dataset
+* Different Domain of Dataset - Legal Cases
 * Used for Generalization Test
 * Total of 3,887 Legal Documents
 * [Link to download](https://archive.ics.uci.edu/ml/datasets/Legal+Case+Reports)

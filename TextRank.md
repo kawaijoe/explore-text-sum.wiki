@@ -3,6 +3,9 @@
 * Graph-based Ranking Statistical Model
 * Each Node is a Sentence
 * Ranking Sentences with Underlying Assumption that Summary Sentences are Similar to most other Sentences
+* Higher Ranking Sentence = Sentence being more similar to other sentences in the text
+
+Click [here](https://web.eecs.umich.edu/~mihalcea/papers/mihalcea.emnlp04.pdf) for more information on TextRank
 
 ## pyTextRank
 * Python Implementation of TextRank
@@ -15,8 +18,41 @@
   * No NLP
 
 ### Running the Model
+There are two different pyTextRank Notebooks, the [first notebook](https://github.com/kawaijoe/explore-text-sum/blob/master/extractive%20models/pyTextRank/run_pyTextRank_perArticle_Example.ipynb) shows how a single article will be processed along with it's output, while the [second notebook](https://github.com/kawaijoe/explore-text-sum/blob/master/extractive%20models/pyTextRank/run_pyTextRank_multiple_files.ipynb) processes multiple data and then stores the generated summaries into a separate folder.
 
-**Links to Jupyter Notebooks:**
+**Additional Steps to Run Different NLP Combinations**
+
+The original [Github](https://github.com/ceteri/pytextrank/blob/master/pytextrank/pytextrank.py) code for the pyTextRank model have been modified by the authors of this repository to run different NLP combinations. Below is a list of detailed steps to run the different NLP combinations.
+
+**1. All NLP**
+
+No additional steps required, base model contains all NLP techniques (Stop words Removal + Lemmatization).
+
+**2. Stop words Removal Only**
+
+Comment out this chunk of code from [pyTextRank.py](https://github.com/kawaijoe/explore-text-sum/blob/master/extractive%20models/pyTextRank/code/pytextrank/pytextrank.py)
+
+```
+line 227  if pos_family in POS_LEMMA:
+...
+line 229     word = word._replace(root=tok_lemma)
+```
+
+**3. Lemmatization Only**
+
+Remove all words from [stop word list](https://github.com/kawaijoe/explore-text-sum/blob/master/extractive%20models/pyTextRank/code/pytextrank/stop.txt)
+
+**4. No NLP**
+
+Step 1 - Remove all words from [stop word list](https://github.com/kawaijoe/explore-text-sum/blob/master/extractive%20models/pyTextRank/code/pytextrank/stop.txt)
+
+Step 2 - Comment out this chunk of code from [pyTextRank.py](https://github.com/kawaijoe/explore-text-sum/blob/master/extractive%20models/pyTextRank/code/pytextrank/pytextrank.py)
+
+```
+line 227  if pos_family in POS_LEMMA:
+...
+line 229     word = word._replace(root=tok_lemma)
+```
 
 ## TextRank4ZH
 * Chinese Python Implementation of TextRank
@@ -27,5 +63,9 @@
 ### Running the Model
 
 ## Other Resources & Dependencies
-* [Link to pyTextRank's GitHub](https://github.com/ceteri/pytextrank)
-* [Link to TextRank4ZH's GitHub](https://github.com/letiantian/TextRank4ZH) 
+* [pyTextRank's GitHub](https://github.com/ceteri/pytextrank)
+* [TextRank4ZH's GitHub](https://github.com/letiantian/TextRank4ZH)
+* [Spacy](https://spacy.io/usage/)
+* [NetworkX](https://networkx.github.io/documentation/stable/index.html)
+* [datasketch](https://github.com/ekzhu/datasketch)
+* [graphviz](https://pypi.org/project/graphviz/)

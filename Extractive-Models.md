@@ -2,4 +2,4 @@ Extractive text summarization techniques involve the selection of sentences from
 
 Extractive technique is the more popular approach as it is an easier task compared to abstractive. In addition, since the extractive approach only selects, removes and rearranges text from the source article, the result is almost guaranteed to be grammatically correct, fairly readable and definitely related to the source
 
-This chapter will detail the three different model used; [pyTextRank](https://github.com/kawaijoe/explore-text-sum/wiki/TextRank#pytextrank), [TextRank4ZH](https://github.com/kawaijoe/explore-text-sum/wiki/TextRank#textrank4zh) and [LexRank](https://github.com/kawaijoe/explore-text-sum/wiki/LexRank).
+This chapter will detail the three different model used: [pyTextRank](https://github.com/kawaijoe/explore-text-sum/wiki/TextRank#pytextrank), [TextRank4ZH](https://github.com/kawaijoe/explore-text-sum/wiki/TextRank#textrank4zh) and [LexRank](https://github.com/kawaijoe/explore-text-sum/wiki/LexRank).

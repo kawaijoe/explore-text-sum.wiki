@@ -29,6 +29,6 @@ This project was done during Melvin and Joe's 6 months internship (semester 3.1)
 
 [Digital Poster](https://drive.google.com/a/np.edu.sg/file/d/1qjdfENF2Tg3K4ES8tvVJqn6e4vAsSFsJ/view?usp=sharing)
 
-[Chinese Models Results](https://docs.google.com/spreadsheets/d/1C4Rh4RTVgTIqfgyLDwqy0B7OO_e8Y3N_056VG_gJ8kE/edit?usp=sharing)
-
 [English Models Results](https://docs.google.com/spreadsheets/d/1jMOGNNkCwqgqD4Z_KOueRJmhAKu0Ja4_UHNeP3WXJsQ/edit?usp=sharing)
+
+[Chinese Models Results](https://docs.google.com/spreadsheets/d/1C4Rh4RTVgTIqfgyLDwqy0B7OO_e8Y3N_056VG_gJ8kE/edit?usp=sharing)
